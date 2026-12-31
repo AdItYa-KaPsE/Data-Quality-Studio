@@ -5,7 +5,7 @@ A browser-based **data profiling, validation and cleansing tool** for SAP Vendor
 **🔗 Live demo:** https://aditya-kapse.github.io/Data-Quality-Studio/
 
 **📘 Full SOP (step-by-step guide with screenshots):** [[SOP.pdf]
-](https://aditya-kapse.github.io/Data-Quality-Studio/SOP.pdf).
+](https://aditya-kapse.github.io/Data-Quality-Studio/SOP.pdf)
 ---
 
 ## Overview
@@ -93,7 +93,8 @@ Download the sample files from the [`docs`](docs) folder and upload them in the 
 
 **Other Datasets:** Upload → Rules (Auto / Advanced) → File summary → Quality report → Cleaned data → Issues → Duplicates → Column profile
 
-See the [SOP](SOP.pdf) for detailed instructions with screenshots.
+See the [[SOP.pdf]
+](https://aditya-kapse.github.io/Data-Quality-Studio/SOP.pdf) for detailed instructions with screenshots.
 
 ---
 
