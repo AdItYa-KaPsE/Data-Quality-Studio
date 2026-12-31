@@ -2,8 +2,9 @@
 
 A browser-based **data profiling, validation and cleansing tool** for SAP Vendor Master data and any other Excel/CSV dataset. It is a single HTML file and runs entirely in the browser, with no installation, server or login.
 
-**🔗 Live demo:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
-**📘 Full SOP (step-by-step guide with screenshots):** [docs/SOP.pdf](docs/SOP.pdf)
+**🔗 Live demo:** https://aditya-kapse.github.io/Data-Quality-Studio/
+
+**📘 Full SOP (step-by-step guide with screenshots):** [SOP.pdf](SOP.pdf)
 
 ---
 
@@ -67,14 +68,14 @@ A second mode, **Other Datasets**, cleans and profiles any Excel/CSV file with *
 ## Getting Started
 
 ### Use online
-Open the live demo link above.
+Open the live demo: **https://aditya-kapse.github.io/Data-Quality-Studio/**
 
 ### Use offline
 1. Download or clone this repository.
 2. Open `index.html` in Microsoft Edge or Google Chrome.
 
 ### Try with sample data
-Use the files in [`sample-data/`](sample-data), or select **Try sample reports** / **Try sample data** inside the tool.
+Download the sample files from the [`docs`](docs) folder and upload them in the tool, or select **Try sample reports** / **Try sample data** inside the tool.
 
 | File | Purpose |
 |---|---|
@@ -92,7 +93,7 @@ Use the files in [`sample-data/`](sample-data), or select **Try sample reports**
 
 **Other Datasets:** Upload → Rules (Auto / Advanced) → File summary → Quality report → Cleaned data → Issues → Duplicates → Column profile
 
-See the [SOP](docs/SOP.pdf) for detailed instructions.
+See the [SOP](SOP.pdf) for detailed instructions with screenshots.
 
 ---
 
@@ -116,9 +117,13 @@ See the [SOP](docs/SOP.pdf) for detailed instructions.
 ```
 ├── index.html          # The application
 ├── README.md
-├── docs/
-│   └── SOP.pdf         # Standard Operating Procedure with screenshots
-└── sample-data/        # Sample SAP extracts and a generic dataset
+├── SOP.pdf             # Standard Operating Procedure with screenshots
+└── docs/               # Sample SAP extracts and a generic dataset
+    ├── sample_LFA1.xlsx
+    ├── sample_ADRC.xlsx
+    ├── sample_ADR6.xlsx
+    ├── sample_LFB1.xlsx
+    └── sample_generic_dataset.csv
 ```
 
 ---
